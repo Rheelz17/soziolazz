@@ -653,6 +653,23 @@
 
     .order-guide li + li { margin-top: 8px; }
 
+    .site-footer {
+      border-top: 1px solid var(--line);
+      background: var(--lavender-light);
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 6px 24px;
+      padding-block: 18px;
+    }
+
+    .footer-content strong { color: var(--ink); }
+
     @media (min-width: 720px) {
       .header { padding-block: 8px; }
       main.container { padding-block: 20px 40px; }
@@ -762,6 +779,12 @@
 </head>
 <body>
   <div id="root"></div>
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Soziolazz</p>
+      <p>Developed by <strong>Rafli Ahmad Fauzi</strong></p>
+    </div>
+  </footer>
 
   <!-- React 18.3.1 UMD dan Babel Standalone 7 dari unpkg -->
   <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" crossorigin></script>
@@ -775,7 +798,6 @@
     const CART_STORAGE_KEY = "soziolazz-cart";
     const HERO_INTERVAL_MS = 3000;
     const REDUCED_MOTION = "(prefers-reduced-motion: reduce)";
-    // Isi dengan nomor WhatsApp bisnis dalam format internasional tanpa tanda +.
     const WHATSAPP_NUMBER = "628210000000";
 
     const rupiahFormatter = new Intl.NumberFormat("id-ID", {
